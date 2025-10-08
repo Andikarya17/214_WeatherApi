@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WeatherAPI — Pencarian Lokasi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <main class="container">
+    <header class="header">
+      <h1>Cuaca Sekitar</h1>
+      <p class="subtitle">Tampilkan negara, provinsi, “kecamatan”*, suhu, longitude, dan latitude.</p>
+      <p class="note">*WeatherAPI tidak punya level <em>kecamatan</em> spesifik; di sini dipakai <code>location.name</code> (kota/kabupaten/area terdekat).</p>
+    </header>
+
+    <section class="panel">
+      <div class="inputs">
+        <div class="field grow">
+          <label for="query">Lokasi</label>
+          <input id="query" type="text" placeholder="Contoh: Yogyakarta, Jakarta, 'Tokyo' atau '-6.2,106.8'" />
+        </div>
+
+        <div class="actions">
+          <button class="btn" id="searchBtn">Cari</button>
+        </div>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Negara</h3>
+          <p id="country" class="value">—</p>
+        </article>
+        <article class="card">
+          <h3>Provinsi</h3>
+          <p id="region" class="value">—</p>
+        </article>
+        <article class="card">
+          <h3>Kecamatan*</h3>
+          <p id="district" class="value">—</p>
+        </article>
+        <article class="card">
+          <h3>Suhu</h3>
+          <p id="temp" class="value">—</p>
+        </article>
+        <article class="card">
+          <h3>Longitude</h3>
+          <p id="lon" class="value">—</p>
+        </article>
+        <article class="card">
+          <h3>Latitude</h3>
+          <p id="lat" class="value">—</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Data oleh <a href="https://www.weatherapi.com/" target="_blank" rel="noopener">WeatherAPI</a>.</small>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
